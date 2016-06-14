@@ -6,6 +6,8 @@
 
 It seems like the same index would be computed for each table given a fixed width. Does this mean that the table sizes vary?
 
+From my searching, it seems like this method adds the hash to the Count-Min Sketch. ([lib/counting.hh](https://github.com/dib-lab/khmer/blob/master/lib/counting.hh) lines 201-245) 
+
 ```
 virtual void count(HashIntoType khash)
     {
