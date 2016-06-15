@@ -12,7 +12,7 @@ __Note__: step 2 may be omitted in which case the `fastq-dump` command will down
 
 ### Method Two
 
-Go to this [page](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=search_seq_name) and input the SRA identifier. This will bring up the runs for that sample and the option to download them as either FASTQ files or FASTA files. This method works fine, although the SRA documentation notes that using the `sra-tools` API is the preferred method in order to make sure the integrity of the files to be downloaded.
+Go to this [page](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=search_seq_name) and input the SRA identifier. This will bring up the runs for that sample and the option to download them as either FASTQ files or FASTA files. This method works fine, although the SRA documentation notes that using the `sra-tools` API is the preferred method in order to ensure the integrity of the files to be downloaded.
 
 ## Inspecting khmer-generated files
 
