@@ -25,3 +25,9 @@ I'm hoping to find a suitable Java implementation of the Murmur3 hash function. 
 ### Outcome
 
 Coded up a Count-Min sketch implementation complete with a working Murmur3 hash function. The initial testing was somewhat promising, but the Java code was pretty slow on the actual brittle start FASTQ data. Began work on a unit test for the Count-Min sketch. Also, I delved closer into the mechanics of binary files in khmer examining the magic files. I also wrote a few notes on how to effectively grab data from the SRA using both the online tools and the sra-tools (CLI). 
+
+## Day Four
+
+### Goals
+
+First, I'm going to try and finish the Count-Min sketch unit test. After that, I'm hoping to optimize the hashing methods in the Count-Min Sketch so that the Java code can execute a full run against the brittle star DNA in under ten minutes. From there, I'm going to implement signature generation and hopefully be able to generate signature files like those from sourmash. From there, I may potentially implement k-means to cluster the data. 
