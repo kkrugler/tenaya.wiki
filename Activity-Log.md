@@ -41,3 +41,7 @@ Today was primarily spent making optimizations to the whole hashing pipeline. K-
 ### Goals
 
 Finish optimizing the k-mer counting by employing a multithreaded model in addition to all of the prior speedups. From there, implement the priority queue for generating the Minhash signatures and generate output files like those from sourmash. If this causes the program to become largely Disk I/O bound, gzip the FastQ data and pass it through a gzip inflater before it gets to the BufferedReader.
+
+### Outcome
+
+Spent most of the morning transferring the existing k-mer processing pipeline from a single-threaded to multi-threaded paradigm. This cut the time needed to process the abyssicola sample from 15 minutes to about 4.5 minutes. In addition, I implemented signatures and a method for estimated the Jaccard index. I was able to run this code on the abyssicola and heros samples, but the signature (1000 hashes long) were two short to find any matches. I'm going to have to run the code at a later date with a signature size closer to 10,000. Along the way, I also discovered some issues with under-counting with the Count-Min Sketch when used with multiple threads. 
