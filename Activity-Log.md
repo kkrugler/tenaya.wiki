@@ -31,3 +31,7 @@ Coded up a Count-Min sketch implementation complete with a working Murmur3 hash 
 ### Goals
 
 First, I'm going to try and finish the Count-Min sketch unit test. After that, I'm hoping to optimize the hashing methods in the Count-Min Sketch so that the Java code can execute a full run against the brittle star DNA in under ten minutes. From there, I'm going to implement signature generation and hopefully be able to generate signature files like those from sourmash. From there, I may potentially implement k-means to cluster the data. 
+
+### Outcome
+
+Today was primarily spent making optimizations to the whole hashing pipeline. K-mer generation was reimplemented to take advantage of the rolling nature of the k-mers thus avoiding costly String operations. Secondly, the Count-Min sketch was speed up by moving to a one dimensional array instead of a two dimensional one. Finally, hashing was reimplemented to specifically generate long hashes of long values and avoiding the generality necessary to hash a full byte array. Overall, these optimizations brought the time needed to iterate over all the 20-mers in the brittle star genome to about 15 minutes. On the side, I added a gradle build to the project and the corresponding changes to the filesystem. I also finished the unit test for the Count-Min sketch and added several others for the new hashing functions and rolling k-mer encoding process.
