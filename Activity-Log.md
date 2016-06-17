@@ -35,3 +35,9 @@ First, I'm going to try and finish the Count-Min sketch unit test. After that, I
 ### Outcome
 
 Today was primarily spent making optimizations to the whole hashing pipeline. K-mer generation was reimplemented to take advantage of the rolling nature of the k-mers thus avoiding costly String operations. Secondly, the Count-Min sketch was speed up by moving to a one dimensional array instead of a two dimensional one. Finally, hashing was reimplemented to specifically generate long hashes of long values and avoiding the generality necessary to hash a full byte array. Overall, these optimizations brought the time needed to iterate over all the 20-mers in the brittle star genome to about 15 minutes. On the side, I added a gradle build to the project and the corresponding changes to the filesystem. I also finished the unit test for the Count-Min sketch and added several others for the new hashing functions and rolling k-mer encoding process.
+
+## Day Five
+
+### Goals
+
+Finish optimizing the k-mer counting by employing a multithreaded model in addition to all of the prior speedups. From there, implement the priority queue for generating the Minhash signatures and generate output files like those from sourmash. If this causes the program to become largely Disk I/O bound, gzip the FastQ data and pass it through a gzip inflater before it gets to the BufferedReader.
