@@ -45,3 +45,9 @@ Finish optimizing the k-mer counting by employing a multithreaded model in addit
 ### Outcome
 
 Spent most of the morning transferring the existing k-mer processing pipeline from a single-threaded to multi-threaded paradigm. This cut the time needed to process the abyssicola sample from 15 minutes to about 4.5 minutes. In addition, I implemented signatures and a method for estimated the Jaccard index. I was able to run this code on the abyssicola and heros samples, but the signature (1000 hashes long) were two short to find any matches. I'm going to have to run the code at a later date with a signature size closer to 10,000. Along the way, I also discovered some issues with under-counting with the Count-Min Sketch when used with multiple threads. 
+
+## Day Six
+
+### Goals
+
+Figure out the problem with the brittle star signatures having a 0% similarity. As part of this, I plan on comparing the multi-threaded vs single-threaded signatures. If these are markedly different, I'll investigate potential race conditions in the signature implementation. 
