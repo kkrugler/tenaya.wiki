@@ -51,3 +51,7 @@ Spent most of the morning transferring the existing k-mer processing pipeline fr
 ### Goals
 
 Figure out the problem with the brittle star signatures having a 0% similarity. As part of this, I plan on comparing the multi-threaded vs single-threaded signatures. If these are markedly different, I'll investigate potential race conditions in the signature implementation. 
+
+### Outcomes
+
+Created a new Count-Min Sketch implementation that employs a chunked array and synchronized blocks during the actual counter increment process. In theory, this implementation is thread safe. Ran the code several times throughout today with various different methods. The single-threaded runs tended to be around 15 minutes for the abyssicola sample. The multi-threaded (unsafe) runs tended to be a little under 5 minutes, and the chunked (safe) multi-threaded runs were around 7.5 minutes. I also emailed Titus to hopefully get some better samples that are more similar that I can download and run tomorrow. Hopefully this will verify that the signatures are being computed correctly.
