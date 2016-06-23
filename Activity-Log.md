@@ -71,3 +71,7 @@ I ran the code against the new RNA sets and got a 38.5% similarity compared to t
 ### Goals
 
 Get some actual DNA samples from the SRA or ENA for comparison. In addition, get a batch script or some other method to download a large dataset of organisms with similar species for clustering. Also, add args4j support.
+
+### Outcome
+
+Added args4j support along with a refactoring of the Main class resulting in two tools: one for signature generation and another for signature comparison. I also ran several tests on the purpuratus data with various options and managed to increase the similarity by using a cutoff of 4 instead of 1 during the normalization process. I also downloaded some green sea urchin DNA to test with. I experimented a little with the Unsafe class in an attempt to create a thread-safe version of the normal Count-Min Sketch using a CAS 'lock'. I also began investigating why the chunked, variable-length Count-Min Sketch isn't producing consistent results. I'm hoping that I left some RNG code somewhere and its not another thread-related issue...
