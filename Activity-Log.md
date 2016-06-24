@@ -75,3 +75,9 @@ Get some actual DNA samples from the SRA or ENA for comparison. In addition, get
 ### Outcome
 
 Added args4j support along with a refactoring of the Main class resulting in two tools: one for signature generation and another for signature comparison. I also ran several tests on the purpuratus data with various options and managed to increase the similarity by using a cutoff of 4 instead of 1 during the normalization process. I also downloaded some green sea urchin DNA to test with. I experimented a little with the Unsafe class in an attempt to create a thread-safe version of the normal Count-Min Sketch using a CAS 'lock'. I also began investigating why the chunked, variable-length Count-Min Sketch isn't producing consistent results. I'm hoping that I left some RNG code somewhere and its not another thread-related issue...
+
+## Day Nine
+
+### Outcome
+
+Added support for reading multiple samples from a single file. I also implemented gzipped file handling. As anticipated, this further limited disk I/O time, giving a small speedup. Finally, I configured gradle to generate an executable jar which uses a CLI similar to gradle where the first argument is an action (i.e. compare or generate) followed by the arguments. To process this, there is a simple `Main` class that routes the command to the `SignatureGenerationTool` or `SignatureComparisonTool` main method.
