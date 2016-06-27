@@ -81,3 +81,9 @@ Added args4j support along with a refactoring of the Main class resulting in two
 ### Outcome
 
 Added support for reading multiple samples from a single file. I also implemented gzipped file handling. As anticipated, this further limited disk I/O time, giving a small speedup. Finally, I configured gradle to generate an executable jar which uses a CLI similar to gradle where the first argument is an action (i.e. compare or generate) followed by the arguments. To process this, there is a simple `Main` class that routes the command to the `SignatureGenerationTool` or `SignatureComparisonTool` main method.
+
+## Day Ten
+
+### Goals
+
+Figure out the easiest way to bulk download metadata and the actual data from the SRA for clustering. Hopefully, this can easily be packaged into a Java executable. Additionally, potentially explore the partition strategy for multi-threading.
