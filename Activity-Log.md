@@ -87,3 +87,7 @@ Added support for reading multiple samples from a single file. I also implemente
 ### Goals
 
 Figure out the easiest way to bulk download metadata and the actual data from the SRA for clustering. Hopefully, this can easily be packaged into a Java executable. Additionally, potentially explore the partition strategy for multi-threading.
+
+### Outcome
+
+Created a script to aggregate data from the SRA by experiment. This approach also leverages a way to easily get metadata.
