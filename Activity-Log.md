@@ -91,3 +91,9 @@ Figure out the easiest way to bulk download metadata and the actual data from th
 ### Outcome
 
 Created a script to aggregate data from the SRA by experiment. This approach also leverages a way to easily get metadata.
+
+## 6/29/16
+
+### Goals
+
+Resolve an issue where some runs are not downloading properly. Potentially get the code up and running in an Amazon instance. Finally work on a clustering algorithm implementation.
