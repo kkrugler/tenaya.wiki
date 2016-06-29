@@ -97,3 +97,7 @@ Created a script to aggregate data from the SRA by experiment. This approach als
 ### Goals
 
 Resolve an issue where some runs are not downloading properly. Potentially get the code up and running in an Amazon instance. Finally work on a clustering algorithm implementation.
+
+### Outcome
+
+Was able to download a lot of canis lupus samples with varying sizes but was unsuccessful with extracting the FASTA data. Worked a bit on clustering, but it was hard to tell if the code was actually working with real data to test on. We're probably going to explore different clustering methods. Didn't get to test on an EC2 instance yet; I'm hoping to get into that tomorrow.
