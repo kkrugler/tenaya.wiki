@@ -20,3 +20,9 @@ Go to this [page](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=search_seq
 ## SRA Samples used in this project
 
 1. Green Sea Urchin ([SRX112896](http://www.ncbi.nlm.nih.gov/sra/SRX112896[accn]))
+
+## Weird Behavior
+
+### SRA phantom runs
+
+I've found experiments whose metadata say that there are more runs than there actually are. For example [ERP015026](http://trace.ncbi.nlm.nih.gov/Traces/sra/?study=ERP015026) claims to have 8 runs (look on the right); however, when you click to access the [run selector](http://trace.ncbi.nlm.nih.gov/Traces/study/?acc=ERP015026), it says there is only one.
