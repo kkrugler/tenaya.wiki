@@ -101,3 +101,9 @@ Resolve an issue where some runs are not downloading properly. Potentially get t
 ### Outcome
 
 Was able to download a lot of canis lupus samples with varying sizes but was unsuccessful with extracting the FASTA data. Worked a bit on clustering, but it was hard to tell if the code was actually working with real data to test on. We're probably going to explore different clustering methods. Didn't get to test on an EC2 instance yet; I'm hoping to get into that tomorrow.
+
+## 6/30/16
+
+### Goals
+
+Work on fixing the existing clustering infrastructure and expanding to include more similarity matrix-based results. Try calculating similarity for different samples.
