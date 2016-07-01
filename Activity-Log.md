@@ -107,3 +107,7 @@ Was able to download a lot of canis lupus samples with varying sizes but was uns
 ### Goals
 
 Work on fixing the existing clustering infrastructure and expanding to include more similarity matrix-based results. Try calculating similarity for different samples.
+
+### Outcome
+
+I worked a bit on fixing the existing clustering algorithm. After that, I worked on restructuring the FASTA/FASTQ parsing code to not rely on line "rewinding." Towards the end of the day, I looked into implementing the FLAME clustering algorithm. Towards the end, I finished implementing what I thought would work, but the third-party JSAT code terminated without errors or real output.
