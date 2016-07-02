@@ -111,3 +111,9 @@ Work on fixing the existing clustering infrastructure and expanding to include m
 ### Outcome
 
 I worked a bit on fixing the existing clustering algorithm. After that, I worked on restructuring the FASTA/FASTQ parsing code to not rely on line "rewinding." Towards the end of the day, I looked into implementing the FLAME clustering algorithm. Towards the end, I finished implementing what I thought would work, but the third-party JSAT code terminated without errors or real output.
+
+## 7/1/16
+
+### Outcome
+
+Today, I finally polished the scripts up enough for testing in an EC2 instance. The downloading went pretty well, but the performance of the Java code was somewhat disappointing. I'm hoping to continue next week with optimizing for the cloud including potentially implementing the partitioning multi-threaded strategy.
