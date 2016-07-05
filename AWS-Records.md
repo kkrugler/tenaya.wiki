@@ -11,6 +11,9 @@
 - Extracted = extracted `.fasta` files from the `.sra` files
 - Processed = created signatures from the `.fasta` files
 
+### Generation args
+`-M 10000000000 -k 20 -c 1 -m partition -b 1048576 -q 10000 -t <threads>`
+
 ### Steps
 1. `aws configure`
 2. `aws s3 cp` necessary files
