@@ -5,7 +5,7 @@
 | 11-20 | yes        | yes       | no        |
 | 21-30 | yes        | no        | no        |
 
-# Key:
+### Key
 - Group = record numbers
 - Downloaded = downloaded `.sra` files
 - Extracted = extracted `.fasta` files from the `.sra` files
