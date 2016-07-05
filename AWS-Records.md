@@ -7,6 +7,9 @@
 
 # Key:
 Group = record numbers
+
 Downloaded = downloaded `.sra` files
+
 Extracted = extracted `.fasta` files from the `.sra` files
+
 Processed = created signatures from the `.fasta` files
