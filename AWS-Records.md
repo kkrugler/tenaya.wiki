@@ -10,3 +10,11 @@
 - Downloaded = downloaded `.sra` files
 - Extracted = extracted `.fasta` files from the `.sra` files
 - Processed = created signatures from the `.fasta` files
+
+### Steps
+1. `aws configure`
+2. `aws s3 cp` necessary files
+3. `scp` scripts and JARs
+4. Run `scripts/install.sh`
+5. Download using `scripts/download.sh`
+6. Process using `java -Xmx20g -jar <tenaya.jar location> generate [args]`
