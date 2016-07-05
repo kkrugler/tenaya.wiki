@@ -117,3 +117,9 @@ I worked a bit on fixing the existing clustering algorithm. After that, I worked
 ### Outcome
 
 Today, I finally polished the scripts up enough for testing in an EC2 instance. The downloading went pretty well, but the performance of the Java code was somewhat disappointing. I'm hoping to continue next week with optimizing for the cloud including potentially implementing the partitioning multi-threaded strategy.
+
+## 7/5/16
+
+### Goals
+
+Get the NIO channel reader working properly with the parsing pipeline and verify that the partition strategy produces results similar to the normal ones and with faster speeds. Once this is all working, try and generate signatures on the AWS EC2 instance.
