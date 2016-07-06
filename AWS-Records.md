@@ -3,7 +3,7 @@
 | ----- | ---------- | --------- | --------- |
 | 1-10  | yes        | yes       | yes       |
 | 11-20 | yes        | yes       | yes       |
-| 21-40 | in progress| no        | no        |
+| 21-40 | yes        | yes       | in progress|
 
 ### Key
 - Group = record numbers
