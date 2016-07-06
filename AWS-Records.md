@@ -1,8 +1,7 @@
 # Records
 | Group | Downloaded | Extracted | Processed |
 | ----- | ---------- | --------- | --------- |
-| 1-10  | yes        | yes       | yes       |
-| 11-20 | yes        | yes       | yes       |
+| 1-20  | yes        | yes       | yes       |
 | 21-40 | yes        | yes       | in progress|
 
 ### Key
