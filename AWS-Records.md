@@ -1,9 +1,9 @@
 # Records
 | Group | Downloaded | Extracted | Processed |
 | ----- | ---------- | --------- | --------- |
-| 1-10  | yes        | yes       | yes        |
-| 11-20 | yes        | yes       | yes        |
-| 21-40 | in progress| no        | yes        |
+| 1-10  | yes        | yes       | yes       |
+| 11-20 | yes        | yes       | yes       |
+| 21-40 | in progress| no        | no        |
 
 ### Key
 - Group = record numbers
