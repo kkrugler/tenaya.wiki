@@ -123,3 +123,13 @@ Today, I finally polished the scripts up enough for testing in an EC2 instance. 
 ### Goals
 
 Get the NIO channel reader working properly with the parsing pipeline and verify that the partition strategy produces results similar to the normal ones and with faster speeds. Once this is all working, try and generate signatures on the AWS EC2 instance.
+
+### Outcome
+
+Got the NIO FASTA reading working with the partition method. I attempted to chip away at the data downloading/signature generating process, but was unable process any samples because of the time required to download the FASTA files from s3.
+
+## 7/6/16
+
+### Goals
+
+Finish downloading the first 50 samples from the 204-echinoderm set. With this data, try to generate signatures and cluster the data with FLAME.
