@@ -2,7 +2,8 @@
 | Group | Downloaded | Extracted | Processed |
 | ----- | ---------- | --------- | --------- |
 | 1-20  | yes        | yes       | yes       |
-| 21-40 | yes        | yes       | in progress|
+| 21-40 | yes        | yes       | yes       |
+| 41-60 | yes        | yes       | in progress|
 
 ### Key
 - Group = record numbers
