@@ -21,3 +21,5 @@
 4. Run `scripts/install.sh`
 5. Download using `scripts/download.sh`
 6. Process using `java -Xmx20g -jar <tenaya.jar location> generate [args]`
+
+Get file list: `cat records.txt | head -n 10 | sed 's/^/\/media\/ephemeral0\/tenaya\/data\//g' | sed 's/$/.fasta/g' | sed ':a;N;$!ba;s/\n/,/g'`
