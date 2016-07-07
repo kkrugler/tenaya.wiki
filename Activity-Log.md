@@ -143,3 +143,7 @@ Success!! We were able to download 56 out of the first 60 samples from the echin
 ### Goals
 
 Download as much of the rest of the echinoderm set as possible and run clustering. Also add the new args4j options to the generate script.
+
+### Outcome
+
+Downloaded another 40 samples for a total of 100 signatures. Made several enhancements to argument-handling in the generation and clustering tools. Worked a lot on getting various clustering methods to work including hierarchical clustering. I also fixed a few issues with the scripts including adding the `unbuffer` command back after finding the proper `yum` package.
