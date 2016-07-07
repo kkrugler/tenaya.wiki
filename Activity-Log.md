@@ -133,3 +133,13 @@ Got the NIO FASTA reading working with the partition method. I attempted to chip
 ### Goals
 
 Finish downloading the first 50 samples from the 204-echinoderm set. With this data, try to generate signatures and cluster the data with FLAME.
+
+### Outcome
+
+Success!! We were able to download 56 out of the first 60 samples from the echinoderm set and most everything is clustering properly by species. It even hiccuped with the bat star samples like Titus mentioned in his blog post about Sourmash.
+
+## 7/7/16
+
+### Goals
+
+Download as much of the rest of the echinoderm set as possible and run clustering. Also add the new args4j options to the generate script.
