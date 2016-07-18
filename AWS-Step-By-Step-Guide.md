@@ -1,0 +1,33 @@
+1. Build the Tenaya jar
+ * `cd <dir>`
+ * `git clone https://github.com/ScaleUnlimited/tenaya.git`
+ * `cd tenaya`
+ * `./gradlew clean jar`
+1. Launch an EC2 instance
+ * Log into [AWS console/](https://console.aws.amazon.com/console/home/)
+ * Click the EC2 service link
+ * Click the "Launch Instance" button
+ * Click the "Select" button to the right of the Amazon Linux AMI (e.g. Amazon Linux AMI 2016.03.3 (HVM), SSD Volume Type).
+ * Select an instance type with good network performance, SSD storage, and at least 15GB of RAM (e.g. c3.8xlarge)
+ * Click the "Next: Configure Instance Details" button.
+ * Click the "Next" Add Storage" button (all defaults on this page should be fine)
+ * Click the "Add New Volume" button, and select "Instance Store 0" from the pop-up menu.
+ * Click the "Add New Volume" button a second time, and select "Instance Store 1" from the pop-up menu.
+ * Click the "Review and Launch" button. This assumes you don't want to use a pre-defined security group.
+ * Click the "Launch" button.
+ * Select either "Choose an existing key pair" (and the appropriate key pair name) or "Create a new key pair" (and enter a name, then download it).
+ * Click the "Launch Instance" button.
+ * Copy the public DNS name from the instance details page.
+1. Upload required files to the instance (we assume your directory is still set to 'tenaya').
+ * `scp -i <path to key pair file> build/libs/tenaya.jar ec2-user@<public DNS>:`
+ * `scp -i <path to key pair file> -r scripts ec2-user@<public DNS>:`
+1. Configure the EC2 server
+ * `ssh -i <path to key pair file> ec2-user@<public DNS>`
+ * TBD - mount the second ephemeral drive
+ * TBD - run the install.sh script
+1. Download SRA files
+ * TBD - document how to download files using the download.sh script
+1. Process fasta files
+ * TBD - document how to generate signatures
+1. Cluster the signatures
+ * TBD - document how to cluster signatures
