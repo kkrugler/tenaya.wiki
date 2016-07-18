@@ -4,7 +4,7 @@
  * `cd tenaya`
  * `./gradlew clean jar`
 1. Launch an EC2 instance
- * Log into [AWS console/](https://console.aws.amazon.com/console/home/)
+ * Log into the [AWS console](https://console.aws.amazon.com/console/home/)
  * Click the EC2 service link
  * Click the "Launch Instance" button
  * Click the "Select" button to the right of the Amazon Linux AMI (e.g. Amazon Linux AMI 2016.03.3 (HVM), SSD Volume Type).
