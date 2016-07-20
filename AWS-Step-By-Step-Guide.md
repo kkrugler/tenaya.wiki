@@ -2,7 +2,7 @@
  * `cd <dir>`
  * `git clone https://github.com/ScaleUnlimited/tenaya.git`
  * `cd tenaya`
- * `./gradlew clean jar`
+ * `./gradlew clean shadowJar`
 1. Launch an EC2 instance
  * Log into the [AWS console](https://console.aws.amazon.com/console/home/)
  * Click the EC2 service link
@@ -23,10 +23,16 @@
  * `scp -i <path to key pair file> -r scripts ec2-user@<public DNS>:`
 1. Configure the EC2 server
  * `ssh -i <path to key pair file> ec2-user@<public DNS>`
- * TBD - mount the second ephemeral drive
- * TBD - run the install.sh script
+ * `sudo fdisk -l` and find the path to the second drive
+ * `sudo mkdir <mount point>`
+ * `sudo mount -t ext3 <path from the previous step> <mount point>` where mount point is usually `/media/ephemeral1/`
+ * `export TENAYA_HOME=<path to tenaya storage dir>`
+ * `sudo ./install.sh` (may require `sudo chmod u+x install.sh`)
+ * `export PATH=$PATH:/home/ec2-user/sratoolkit.2.6.3-ubuntu64/bin`
 1. Download SRA files
- * TBD - document how to download files using the download.sh script
+ * Acquire a newline-delimited list of SRA runs by running `java -jar <path to tenaya.jar> search -o <organism scientific name with plus signs instead of spaces> > runs.txt` or `java -jar <path to tenaya.jar> fetch <list of experiment accessions separated by spaces> > runs.txt` or manually typing out the file.
+ * `./download.sh <directory to dump FASTA data into>` (this tool accepts run accessions from standard in; type each accession followed by a newline and two newlines to end the input)
+ * Note: because of the way `download.sh` works, you can pipe run accessions into it. For example, `cat runs.txt | ./download.sh <directory to dump FASTA data into>`
 1. Process fasta files
  * TBD - document how to generate signatures
 1. Cluster the signatures
