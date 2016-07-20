@@ -34,6 +34,6 @@
  * `./download.sh <directory to dump FASTA data into>` (this tool accepts run accessions from standard in; type each accession followed by a newline and two newlines to end the input)
  * Note: because of the way `download.sh` works, you can pipe run accessions into it. For example, `cat runs.txt | ./download.sh <directory to dump FASTA data into>`
 1. Process fasta files
- * TBD - document how to generate signatures
+ * `sudo ./process.sh <comma-separated file list> <number of processes> <number of threads>` (Note: optimized for a c3.8xlarge instance)
 1. Cluster the signatures
- * TBD - document how to cluster signatures
+ * `java -jar <path to tenaya.jar> cluster` for usage.
